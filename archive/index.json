@@ -1,32 +1,63 @@
 [
   {
+    "week": "2026-W48",
+    "friday": "20261127",
+    "products": {
+      "AN": {
+        "md": "chem99_AN_번역_20261127.md.enc",
+        "html": "chem99레포트_AN_20261127.html",
+        "pptx": "chem99레포트_AN_20261127_전체_S01-S16.pptx.enc"
+      },
+      "BD": {
+        "md": "chem99_BD_번역_20261127.md.enc",
+        "html": "chem99레포트_BD_20261127.html",
+        "pptx": "chem99레포트_BD_20261127_전체_S01-S14.pptx.enc"
+      },
+      "BPA": {
+        "md": "chem99_BPA_번역_20261127.md.enc",
+        "html": "chem99레포트_BPA_20261127.html",
+        "pptx": "chem99레포트_BPA_20261127_전체_S01-S14.pptx.enc"
+      },
+      "MMA": {
+        "md": "chem99_MMA_번역_20261127.md.enc",
+        "html": "chem99레포트_MMA_20261127.html",
+        "pptx": "chem99레포트_MMA_20261127_전체_S01-S12.pptx.enc"
+      },
+      "SM": {
+        "md": "chem99_SM_번역_20261127.md.enc",
+        "html": "chem99레포트_SM_20261127.html",
+        "pptx": "chem99레포트_SM_20261127_전체_S01-S21.pptx.enc"
+      }
+    }
+  },
+  {
     "week": "2026-W47",
     "friday": "20261120",
     "products": {
       "AN": {
-        "md": "chem99_AN_번역_20261120.md",
+        "md": "chem99_AN_번역_20261120.md.enc",
         "html": "chem99레포트_AN_20261120.html",
-        "pptx": "chem99레포트_AN_20261120_전체_S01-S16.pptx"
+        "pptx": "chem99레포트_AN_20261120_전체_S01-S16.pptx.enc"
       },
       "BD": {
-        "md": "chem99_BD_번역_20261120.md",
+        "md": "chem99_BD_번역_20261120.md.enc",
         "html": "chem99레포트_BD_20261120.html",
-        "pptx": "chem99레포트_BD_20261120_전체_S01-S14.pptx"
+        "pptx": "chem99레포트_BD_20261120_전체_S01-S14.pptx.enc"
       },
       "BPA": {
-        "md": "chem99_BPA_번역_20261120.md",
+        "md": "chem99_BPA_번역_20261120.md.enc",
         "html": "chem99레포트_BPA_20261120.html",
-        "pptx": "chem99레포트_BPA_20261120_전체_S01-S14.pptx"
+        "pptx": "chem99레포트_BPA_20261120_전체_S01-S14.pptx.enc"
       },
       "MMA": {
-        "md": "chem99_MMA_번역_20261120.md",
+        "md": "chem99_MMA_번역_20261120.md.enc",
         "html": "chem99레포트_MMA_20261120.html",
-        "pptx": "chem99레포트_MMA_20261120_전체_S01-S12.pptx"
+        "pptx": "chem99레포트_MMA_20261120_전체_S01-S12.pptx.enc"
       },
       "SM": {
-        "md": "chem99_SM_번역_20261120.md",
+        "md": "chem99_SM_번역_20261120.md.enc",
         "html": "chem99레포트_SM_20261120.html",
-        "pptx": "chem99레포트_SM_20261120_전체_S01-S21.pptx"
+        "pptx": "chem99레포트_SM_20261120_전체_S01-S21.pptx.enc"
       }
     }
   }
