@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>CHEM99 주간 시황 보고서 아카이브</title>
 <link rel="icon" type="image/png" sizes="192x192" href="assets/lam-sci-a-192.png">
 <link rel="shortcut icon" href="assets/lam-sci-a.ico">
@@ -26,6 +27,16 @@
   a:hover{text-decoration:underline}
   .na{color:#bfbfbf}
   .foot{margin-top:26px;font-size:12px;color:#7f7f7f;line-height:1.7}
+  #relock{border:1px solid #bfbfbf;background:#fff;border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer}
+  [hidden]{display:none !important}
+
+  .lockbox{max-width:340px;margin:12vh auto 0;background:#fff;border:1px solid #d9d9d9;border-radius:12px;padding:26px 22px;text-align:center}
+  .lockbox h2{margin:0 0 6px;font-size:19px;color:#0c4270}
+  .lockbox p{margin:0 0 14px;font-size:13px;color:#595959;line-height:1.6;word-break:keep-all}
+  .lockbox input{box-sizing:border-box;width:100%;padding:11px 12px;font-size:16px;border:1px solid #bfbfbf;border-radius:8px;margin-bottom:8px}
+  .lockbox button{width:100%;padding:11px;font-size:15px;font-weight:700;color:#fff;background:#0c4270;border:0;border-radius:8px;cursor:pointer}
+  #msg{min-height:18px;margin-top:10px;font-size:13px;color:#d00000}
+
 </style>
 </head>
 <body>
@@ -33,8 +44,69 @@
   <img class="logo" src="assets/lam-sci-wordmark-ui.png" alt="LAM SCI">
   <h1>CHEM99 주간 시황 보고서 아카이브</h1>
   <div class="sub">卓创资讯(SCI99) 주보 번역 + 회사양식 HTML 보고서를 주차별(ISO 주차)로 보관합니다. 주차는 기준 금요일 기준이며 원문 회차(제NN기)와 다릅니다.</div>
-  <details class="wk" open><summary><b>2026-W47</b> <span class="fr">기준 금요일 2026-11-20 · 5개 품목</span></summary><table><thead><tr><th>품목</th><th>HTML</th><th>PPT</th><th>번역(MD)</th></tr></thead><tbody><tr><td class="pn">스티렌모노머 (SM)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261120.html">보고서 열기</a></td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261120_%EC%A0%84%EC%B2%B4_S01-S21.pptx" download>PPT 받기</a></td><td><a href="archive/2026-W47/chem99_SM_%EB%B2%88%EC%97%AD_20261120.md">번역본</a></td></tr><tr><td class="pn">아크릴로니트릴 (AN)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261120.html">보고서 열기</a></td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261120_%EC%A0%84%EC%B2%B4_S01-S16.pptx" download>PPT 받기</a></td><td><a href="archive/2026-W47/chem99_AN_%EB%B2%88%EC%97%AD_20261120.md">번역본</a></td></tr><tr><td class="pn">부타디엔 (BD)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261120.html">보고서 열기</a></td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261120_%EC%A0%84%EC%B2%B4_S01-S14.pptx" download>PPT 받기</a></td><td><a href="archive/2026-W47/chem99_BD_%EB%B2%88%EC%97%AD_20261120.md">번역본</a></td></tr><tr><td class="pn">비스페놀A (BPA)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261120.html">보고서 열기</a></td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261120_%EC%A0%84%EC%B2%B4_S01-S14.pptx" download>PPT 받기</a></td><td><a href="archive/2026-W47/chem99_BPA_%EB%B2%88%EC%97%AD_20261120.md">번역본</a></td></tr><tr><td class="pn">메틸메타크릴레이트 (MMA)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261120.html">보고서 열기</a></td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261120_%EC%A0%84%EC%B2%B4_S01-S12.pptx" download>PPT 받기</a></td><td><a href="archive/2026-W47/chem99_MMA_%EB%B2%88%EC%97%AD_20261120.md">번역본</a></td></tr></tbody></table></details>
-  <div class="foot">이 페이지는 <code>python3 scripts/archive.py build</code> 로 자동 생성됩니다 (직접 수정하지 마세요). 기존 War Room 대시보드는 <a href="warroom/index.html">warroom/</a> 에 있습니다.</div>
+<form class="lockbox" id="lockform">
+  <h2>비밀번호 확인</h2>
+  <p>사내 공유용 보고서입니다. 비밀번호를 입력하세요.</p>
+  <input type="password" id="pw" autocomplete="current-password" placeholder="비밀번호" aria-label="비밀번호">
+  <button type="submit">열기</button>
+  <div id="msg"></div>
+</form>
+  <div id="content" hidden>
+  <details class="wk" open><summary><b>2026-W48</b> <span class="fr">기준 금요일 2026-11-27 · 5개 품목</span></summary><table><thead><tr><th>품목</th><th>HTML</th><th>PPT</th><th>번역(MD)</th></tr></thead><tbody><tr><td class="pn">스티렌모노머 (SM)</td><td><a href="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261127.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261127_%EC%A0%84%EC%B2%B4_S01-S21.pptx.enc" data-name="chem99레포트_SM_20261127_전체_S01-S21.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99_SM_%EB%B2%88%EC%97%AD_20261127.md.enc" data-name="chem99_SM_번역_20261127.md">번역본 받기</a></td></tr><tr><td class="pn">아크릴로니트릴 (AN)</td><td><a href="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261127.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261127_%EC%A0%84%EC%B2%B4_S01-S16.pptx.enc" data-name="chem99레포트_AN_20261127_전체_S01-S16.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99_AN_%EB%B2%88%EC%97%AD_20261127.md.enc" data-name="chem99_AN_번역_20261127.md">번역본 받기</a></td></tr><tr><td class="pn">부타디엔 (BD)</td><td><a href="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261127.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261127_%EC%A0%84%EC%B2%B4_S01-S14.pptx.enc" data-name="chem99레포트_BD_20261127_전체_S01-S14.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99_BD_%EB%B2%88%EC%97%AD_20261127.md.enc" data-name="chem99_BD_번역_20261127.md">번역본 받기</a></td></tr><tr><td class="pn">비스페놀A (BPA)</td><td><a href="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261127.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261127_%EC%A0%84%EC%B2%B4_S01-S14.pptx.enc" data-name="chem99레포트_BPA_20261127_전체_S01-S14.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99_BPA_%EB%B2%88%EC%97%AD_20261127.md.enc" data-name="chem99_BPA_번역_20261127.md">번역본 받기</a></td></tr><tr><td class="pn">메틸메타크릴레이트 (MMA)</td><td><a href="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261127.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261127_%EC%A0%84%EC%B2%B4_S01-S12.pptx.enc" data-name="chem99레포트_MMA_20261127_전체_S01-S12.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W48/chem99_MMA_%EB%B2%88%EC%97%AD_20261127.md.enc" data-name="chem99_MMA_번역_20261127.md">번역본 받기</a></td></tr></tbody></table></details><details class="wk"><summary><b>2026-W47</b> <span class="fr">기준 금요일 2026-11-20 · 5개 품목</span></summary><table><thead><tr><th>품목</th><th>HTML</th><th>PPT</th><th>번역(MD)</th></tr></thead><tbody><tr><td class="pn">스티렌모노머 (SM)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261120.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_SM_20261120_%EC%A0%84%EC%B2%B4_S01-S21.pptx.enc" data-name="chem99레포트_SM_20261120_전체_S01-S21.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99_SM_%EB%B2%88%EC%97%AD_20261120.md.enc" data-name="chem99_SM_번역_20261120.md">번역본 받기</a></td></tr><tr><td class="pn">아크릴로니트릴 (AN)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261120.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_AN_20261120_%EC%A0%84%EC%B2%B4_S01-S16.pptx.enc" data-name="chem99레포트_AN_20261120_전체_S01-S16.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99_AN_%EB%B2%88%EC%97%AD_20261120.md.enc" data-name="chem99_AN_번역_20261120.md">번역본 받기</a></td></tr><tr><td class="pn">부타디엔 (BD)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261120.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BD_20261120_%EC%A0%84%EC%B2%B4_S01-S14.pptx.enc" data-name="chem99레포트_BD_20261120_전체_S01-S14.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99_BD_%EB%B2%88%EC%97%AD_20261120.md.enc" data-name="chem99_BD_번역_20261120.md">번역본 받기</a></td></tr><tr><td class="pn">비스페놀A (BPA)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261120.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_BPA_20261120_%EC%A0%84%EC%B2%B4_S01-S14.pptx.enc" data-name="chem99레포트_BPA_20261120_전체_S01-S14.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99_BPA_%EB%B2%88%EC%97%AD_20261120.md.enc" data-name="chem99_BPA_번역_20261120.md">번역본 받기</a></td></tr><tr><td class="pn">메틸메타크릴레이트 (MMA)</td><td><a href="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261120.html">보고서 열기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99%EB%A0%88%ED%8F%AC%ED%8A%B8_MMA_20261120_%EC%A0%84%EC%B2%B4_S01-S12.pptx.enc" data-name="chem99레포트_MMA_20261120_전체_S01-S12.pptx">PPT 받기</a></td><td><a href="#" class="dl" data-src="archive/2026-W47/chem99_MMA_%EB%B2%88%EC%97%AD_20261120.md.enc" data-name="chem99_MMA_번역_20261120.md">번역본 받기</a></td></tr></tbody></table></details>
+  <div class="foot"><button type="button" id="relock">다시 잠그기</button><br>사내 공유용입니다. 비밀번호는 탭을 닫으면 지워집니다.</div>
+  </div>
 </div>
+<script>
+(function () {
+  var CONF = {"salt": "WKWnWHaDNdUs57dzGvTwzg==", "iter": 600000, "check": "N+6eje1jcQ+Gs+xihyvwRbb1q2qbDle5s/OU5PDFg0urbKKnxA=="};
+  var STORE = 'chem99-key';                                              // 이 탭에서만 기억(탭을 닫으면 지워짐)
+  function fromB64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function toB64(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  async function keyFrom(pw) {                                           // 비밀번호 → 열쇠
+    var base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw.trim().normalize('NFC')), 'PBKDF2', false, ['deriveBits']);
+    var bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: fromB64(CONF.salt), iterations: CONF.iter, hash: 'SHA-256' }, base, 256);
+    return new Uint8Array(bits);
+  }
+  async function unseal(raw, blob) {                                     // IV(12) + 암호문 → 평문
+    var key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+    return new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: blob.slice(0, 12) }, key, blob.slice(12)));
+  }
+  function savedKey() { try { var s = sessionStorage.getItem(STORE); return s ? fromB64(s) : null; } catch (e) { return null; } }
+  function saveKey(raw) { try { sessionStorage.setItem(STORE, toB64(raw)); } catch (e) { } }
+  function clearKey() { try { sessionStorage.removeItem(STORE); } catch (e) { } }
+  function say(t) { document.getElementById('msg').textContent = t; }
+
+  function openHub() { document.getElementById('lockform').hidden = true; document.getElementById('content').hidden = false; }
+  async function download(a) {                                           // 암호화 파일을 받아 풀어서 저장
+    var raw = savedKey(); if (!raw) { location.reload(); return; }
+    var label = a.textContent; a.textContent = '받는 중…';
+    try {
+      var res = await fetch(a.getAttribute('data-src'), { cache: 'no-cache' });
+      if (!res.ok) throw new Error('nofile');
+      var plain = await unseal(raw, new Uint8Array(await res.arrayBuffer()));
+      var name = a.getAttribute('data-name');
+      var type = /\.pptx$/.test(name) ? 'application/vnd.openxmlformats-officedocument.presentationml.presentation' : 'text/markdown;charset=utf-8';
+      var url = URL.createObjectURL(new Blob([plain], { type: type }));
+      var t = document.createElement('a'); t.href = url; t.download = name; document.body.appendChild(t); t.click(); t.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    } catch (e) { alert(e.message === 'nofile' ? '파일을 찾을 수 없습니다.' : '파일을 열 수 없습니다. 새로고침 후 비밀번호를 다시 입력하세요.'); }
+    a.textContent = label;
+  }
+  window.addEventListener('load', async function () {
+    var form = document.getElementById('lockform');
+    if (!window.crypto || !crypto.subtle) { say('이 브라우저에서는 열 수 없습니다. 최신 크롬·엣지·사파리에서 https 주소로 여세요.'); return; }
+    form.addEventListener('submit', async function (ev) {
+      ev.preventDefault(); say('확인 중…');
+      try { var raw = await keyFrom(document.getElementById('pw').value); await unseal(raw, fromB64(CONF.check)); saveKey(raw); say(''); openHub(); }
+      catch (e) { say('비밀번호가 올바르지 않습니다.'); }
+    });
+    document.querySelectorAll('a.dl').forEach(function (a) { a.addEventListener('click', function (ev) { ev.preventDefault(); download(a); }); });
+    document.getElementById('relock').addEventListener('click', function () { clearKey(); location.reload(); });
+    var raw = savedKey();
+    if (raw) { try { await unseal(raw, fromB64(CONF.check)); openHub(); return; } catch (e) { clearKey(); } }
+    document.getElementById('pw').focus();
+  });
+})();
+</script>
 </body>
 </html>
